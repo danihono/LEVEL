@@ -38,7 +38,7 @@ export const units: Unit[] = [
     city: 'CAMPINAS - CAMBUÍ',
     name: 'LEVEL CAMBUÍ CAMPINAS',
     address: 'R. Maria Monteiro, 744 - Cambuí, Campinas - SP, 13025-152',
-    photos: ['/images/cambui-fachada.png', '/images/cambui.jpeg'],
+    photos: ['/images/cambui-fachada.jpg', '/images/cambui-tatame.jpg'],
     whatsapp: '5519974075861',
   },
   {
