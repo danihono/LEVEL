@@ -138,7 +138,7 @@ const AppSection: React.FC = () => {
               className="bb-btn inline-flex items-center gap-3 rounded-full px-8 py-4 text-sm font-black tracking-[0.18em] text-white"
             >
               {t('app_btn_download')}
-              <span className="text-brand-gold">↓</span>
+              <span className="text-brand-gold">→</span>
             </a>
           </div>
         </div>
